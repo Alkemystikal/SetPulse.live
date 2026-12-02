@@ -1,94 +1,66 @@
 {
-  "generated_at": "2026-11-29T20:03:58.240393+00:00",
+  "generated_at": "2026-12-02T10:16:16.896282+00:00",
   "window_source": "caption_cue_auto_detected",
   "comics": {
     "between_sets": {
-      "messages": 37,
-      "avg_sentiment": -0.027,
-      "positive": 0,
+      "messages": 97,
+      "avg_sentiment": 0.0722,
+      "positive": 8,
       "negative": 1,
-      "neutral": 36
-    },
-    "unknown (auto-detected, please verify)": {
-      "messages": 88,
-      "avg_sentiment": 0.0682,
-      "positive": 7,
-      "negative": 1,
-      "neutral": 80
-    },
-    "Skyler (auto-detected, please verify)": {
-      "messages": 34,
-      "avg_sentiment": 0.0588,
-      "positive": 2,
-      "negative": 0,
-      "neutral": 32
-    },
-    "MORGAN TOMASIAN (auto-detected, please verify)": {
-      "messages": 64,
-      "avg_sentiment": 0.1094,
-      "positive": 7,
-      "negative": 0,
-      "neutral": 57
-    },
-    "ABBY ROSE (auto-detected, please verify)": {
-      "messages": 65,
-      "avg_sentiment": 0.0923,
-      "positive": 6,
-      "negative": 0,
-      "neutral": 59
-    },
-    "not Jackson if (auto-detected, please verify)": {
-      "messages": 27,
-      "avg_sentiment": 0.0741,
-      "positive": 2,
-      "negative": 0,
-      "neutral": 25
+      "neutral": 88
     },
     "Mr (auto-detected, please verify)": {
-      "messages": 55,
-      "avg_sentiment": 0.0364,
+      "messages": 120,
+      "avg_sentiment": 0.0917,
+      "positive": 14,
+      "negative": 3,
+      "neutral": 103
+    },
+    "Bashar (auto-detected, please verify)": {
+      "messages": 5,
+      "avg_sentiment": 0.0,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 5
+    },
+    "unknown (auto-detected, please verify)": {
+      "messages": 168,
+      "avg_sentiment": 0.0298,
+      "positive": 11,
+      "negative": 6,
+      "neutral": 151
+    },
+    "those two (auto-detected, please verify)": {
+      "messages": 39,
+      "avg_sentiment": 0.0513,
       "positive": 4,
       "negative": 2,
-      "neutral": 49
+      "neutral": 33
     },
-    "BASHAR (auto-detected, please verify)": {
-      "messages": 154,
-      "avg_sentiment": 0.013,
+    "Cody Heck (auto-detected, please verify)": {
+      "messages": 105,
+      "avg_sentiment": 0.0952,
       "positive": 11,
-      "negative": 9,
-      "neutral": 134
+      "negative": 1,
+      "neutral": 93
     },
-    "DAVID AHEARN (auto-detected, please verify)": {
-      "messages": 53,
-      "avg_sentiment": 0.1132,
-      "positive": 6,
+    "my Cooper (auto-detected, please verify)": {
+      "messages": 25,
+      "avg_sentiment": 0.08,
+      "positive": 2,
       "negative": 0,
+      "neutral": 23
+    },
+    "Cooper (auto-detected, please verify)": {
+      "messages": 57,
+      "avg_sentiment": 0.1404,
+      "positive": 9,
+      "negative": 1,
       "neutral": 47
-    },
-    "David (auto-detected, please verify)": {
-      "messages": 54,
-      "avg_sentiment": 0.0556,
-      "positive": 3,
-      "negative": 0,
-      "neutral": 51
-    },
-    "your host (auto-detected, please verify)": {
-      "messages": 247,
-      "avg_sentiment": 0.0607,
-      "positive": 17,
-      "negative": 2,
-      "neutral": 228
-    },
-    "HIM (auto-detected, please verify)": {
-      "messages": 9,
-      "avg_sentiment": 0.1111,
-      "positive": 1,
-      "negative": 0,
-      "neutral": 8
     }
   },
   "totals": {
-    "messages": 887,
-    "comics_with_chat": 11
+    "messages": 616,
+    "comics_with_chat": 7
   }
 }
